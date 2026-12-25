@@ -65,5 +65,3 @@
 
 <a href="https://patreon.com/ScurottBOT"><img src="./assets/patreon.svg" width="400" alt="Patreon destekçisi ol" /></a>
 <a href="https://buymeacoffee.com/scurott"><img src="./assets/buymeacoffee.svg" width="400" alt="Buy Me a Coffee ile kahve ısmarla" /></a>
-
-<img src="https://komarev.com/ghpvc/?username=AkdenizDev&label=Profil%20Ziyareti&color=9747f5&style=flat-square" alt="Profil ziyareti" />
